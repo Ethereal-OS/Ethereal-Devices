@@ -27,3 +27,6 @@ Security Patch - September 2025
 # 31-12-2025
 Security Patch - October - December 2025
 Minimal Kernel Tweaks
+
+# 30-12-2026
+Security Patch - January - December 2026
